@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Skyora Instagram launch guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Belleza&family=Manrope:wght@400;500;600;700&display=block" rel="stylesheet" />
+<style>
+  :root { --ink:#1a1919; --charcoal:#232121; --graphite:#2e2b2b; --cream:#f8f4ee; --sand:#efe7dc; --gold:#c4986a; --gold-l:#d9b48b; --gold-d:#8a6540; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { width:2400px; background:var(--charcoal); color:var(--cream); font-family:Manrope, sans-serif; padding:72px 72px 70px; }
+  .label { font-size:18px; font-weight:600; letter-spacing:.34em; text-transform:uppercase; color:var(--gold); }
+  .label::before { content:""; display:inline-block; width:44px; height:2px; background:currentColor; vertical-align:middle; margin-right:18px; transform:translateY(-2px); }
+  h1 { font-family:Belleza, serif; font-weight:400; font-size:76px; line-height:1.05; margin-top:16px; }
+  h1 span { color:var(--gold-l); }
+  .rules { display:grid; grid-template-columns:repeat(4, 1fr); gap:18px; margin:40px 0 34px; }
+  .rule { border-left:2px solid var(--gold); padding:4px 0 4px 20px; font-size:18px; line-height:1.5; color:rgba(248,244,238,.75); }
+  .rule b { display:block; font-size:14px; letter-spacing:.2em; text-transform:uppercase; color:var(--gold); margin-bottom:4px; }
+  .rule code { font-family:inherit; color:var(--cream); font-weight:600; }
+
+  .head { display:grid; grid-template-columns:210px 1fr 1fr; gap:22px; padding:0 26px 12px; font-size:14px; font-weight:700; letter-spacing:.24em; text-transform:uppercase; color:rgba(248,244,238,.4); }
+  .row { display:grid; grid-template-columns:210px 1fr 1fr; gap:22px; background:var(--graphite); border:1px solid rgba(255,255,255,.06); border-radius:22px; padding:26px; margin-bottom:16px; }
+  .row.launch { background:linear-gradient(90deg, #3a2f24, #2e2b2b 60%); border:2px solid var(--gold); }
+  .dow { font-size:16px; font-weight:600; letter-spacing:.3em; text-transform:uppercase; color:var(--gold); }
+  .date { font-family:Belleza, serif; font-size:60px; line-height:1; margin-top:8px; }
+  .count { margin-top:12px; font-size:17px; font-weight:600; color:rgba(248,244,238,.55); }
+  .launch .count { color:var(--gold-l); }
+  .folder { margin-top:18px; font-size:14px; line-height:1.45; color:rgba(248,244,238,.45); }
+  .folder b { color:rgba(248,244,238,.75); font-weight:600; }
+
+  .cell { display:grid; grid-template-columns:auto 1fr; gap:22px; align-items:start; }
+  .thumb { width:200px; height:250px; border-radius:12px; overflow:hidden; background:#1a1919; border:1px solid rgba(196,152,106,.35); display:flex; align-items:center; justify-content:center; }
+  .thumb.tall { width:141px; }
+  .thumb img { width:100%; height:100%; object-fit:cover; display:block; }
+  .thumb.none { font-size:15px; color:rgba(248,244,238,.35); text-align:center; padding:14px; }
+  .tag { display:inline-block; font-size:13px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; padding:5px 11px; border-radius:999px; vertical-align:middle; }
+  .t-Post { background:var(--cream); color:var(--ink); }
+  .t-Reel { background:var(--gold); color:var(--ink); }
+  .t-Carousel { background:var(--sand); color:var(--gold-d); }
+  .t-Story { border:1.5px solid var(--gold); color:var(--gold-l); padding:3.5px 10px; }
+  .time { font-size:14px; font-weight:600; color:rgba(248,244,238,.5); margin-left:10px; letter-spacing:.06em; }
+  .title { font-family:Belleza, serif; font-size:30px; line-height:1.15; margin-top:10px; }
+  .file { margin-top:6px; font-size:15px; color:var(--gold-l); font-weight:600; }
+  .cap { margin-top:10px; font-size:16px; line-height:1.48; color:rgba(248,244,238,.78); white-space:pre-line; }
+  .tags { margin-top:8px; font-size:15px; font-weight:600; color:var(--gold); }
+  .how { margin-top:10px; font-size:17px; line-height:1.5; color:rgba(248,244,238,.78); }
+  .foot { margin-top:26px; font-size:17px; color:rgba(248,244,238,.5); }
+</style>
+</head>
+<body>
+  <div class="label">Instagram · skyoraproperties.com launch</div>
+  <h1>What to post, <span>day by day: 29 Nov – 1 Dec.</span></h1>
+
+  <div class="rules">
+    <div class="rule"><b>Where the files are</b>The shared folder has one folder per day. Each has the post, the story and a <code>caption.txt</code> to copy.</div>
+    <div class="rule"><b>When to post</b>Story in the morning, around <code>10 AM</code>. Feed post or reel in the evening, around <code>7:30 PM</code>. <b style="display:inline;letter-spacing:0;text-transform:none;font-size:18px">Today (29 Nov): post both as soon as you can.</b></div>
+    <div class="rule"><b>Captions & hashtags</b>Paste caption.txt as it is. Instagram allows up to 5 hashtags; keep them at the end of the caption.</div>
+    <div class="rule"><b>Every day</b>Post the same story to WhatsApp Status. Reply to every comment and DM the same day.</div>
+  </div>
+
+  <div class="head"><div>Day</div><div>Feed · post / reel / carousel</div><div>Story</div></div>
+  <div id="rows"></div>
+  <div class="foot">Before 1 Dec: connect skyoraproperties.com in Vercel, add the real phone / WhatsApp number and office address to the site, and turn on Google Analytics.</div>
+
+<script src="guide-data.js"></script>
+<script>
+const enc = (s) => encodeURI(s);
+const thumb = (src, tall) => src
+  ? `<div class="thumb${tall ? " tall" : ""}"><img src="${enc(src)}" alt=""></div>`
+  : `<div class="thumb tall none">Share the post</div>`;
+document.getElementById("rows").innerHTML = GUIDE.map((d) => `
+  <div class="row${d.launch ? " launch" : ""}">
+    <div>
+      <div class="dow">${d.dow}</div><div class="date">${d.date}</div><div class="count">${d.count}</div>
+      <div class="folder">Folder<br><b>${d.folder}</b></div>
+    </div>
+    <div class="cell">
+      ${thumb(d.feed.thumb, d.feed.type === "Reel")}
+      <div>
+        <span class="tag t-${d.feed.type}">${d.feed.type}</span><span class="time">${d.feed.time || "7:30 PM"}</span>
+        <div class="title">${d.feed.title}</div>
+        <div class="file">${d.feed.files}</div>
+        <div class="cap">${d.feed.caption}</div>
+        <div class="tags">${d.feed.tags}</div>
+      </div>
+    </div>
+    <div class="cell">
+      ${thumb(d.story.thumb, true)}
+      <div>
+        <span class="tag t-Story">Story</span><span class="time">${d.story.time || "10 AM"}</span>
+        <div class="title">${d.story.title}</div>
+        <div class="file">${d.story.files}</div>
+        <div class="how">${d.story.how}</div>
+      </div>
+    </div>
+  </div>`).join("");
+</script>
+</body>
+</html>
